@@ -181,13 +181,4 @@ MIT Litsenziyasi - tafsilotlar uchun LICENSE faylini ko'ring
 - [Framer Motion](https://www.framer.com/motion/) animatsiyalar uchun
 - [Lucide](https://lucide.dev/) ikonlar uchun
 
-## 📞 Support
-
-If you encounter any issues or have questions:
-1. Check the existing issues on GitHub
-2. Create a new issue with detailed information
-3. Include steps to reproduce the problem
-
----
-
-**Happy coding! 🌟**
+## 📞 Support +998901249484 or @Sunnat0401
